@@ -1,6 +1,27 @@
+# OS specific
+.DS_Store
+
+# IDE and Project files
+.idea/
+*.iml
+out/
+.bsp/
+
+# Build artifacts (SBT)
+target/
+project/target/
+project/project/
+
+# Compiled files
 *.class
 *.tasty
-*.log
+
+# Test files (Recursive)
+*.sh
+*.vc
+*.sol
+*.out
+misc/
 
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
